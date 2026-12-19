@@ -118,6 +118,21 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .nol b{color:#e8c977;font-weight:600}.nol em{font-style:normal;color:#a99a86}
 .rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
 @media(max-width:1000px){.links{display:none}h1{font-size:56px}h2{font-size:40px}.grid{grid-template-columns:1fr 1fr}.mosaic{grid-template-columns:1fr 1fr}.plat,.liv,.resto{grid-template-columns:1fr}.seal,.kanji{display:none}.band .w{grid-template-columns:1fr;gap:14px}.band .w>div{border:0;padding:0}.liv{padding:40px}.plat .t{padding:36px}.w{padding:0 22px}.quote{background-attachment:scroll}.quote p{font-size:36px}}
+/* calibrage : pas de retours à la ligne parasites */
+.logo,.logo span,.tel,.links a,.btn,.m h3,.lst b,.lst i,.hrs b,.card b,.band b,.tile h3,.seal small,.code{white-space:nowrap}
+.logo .wm,.logo .rf{font-size:clamp(20px,2.1vw,30px)}
+.nav{gap:clamp(18px,2.6vw,40px)}
+.links{gap:clamp(16px,2.2vw,34px);letter-spacing:.24em}
+h1{font-size:clamp(46px,6.2vw,88px);max-width:none}
+h1 .l{display:block}
+h2{font-size:clamp(36px,4.2vw,58px)}
+.m h3{font-size:clamp(17px,1.5vw,22px);overflow:hidden;text-overflow:ellipsis}
+.tile h3{font-size:clamp(20px,1.9vw,28px)}.tile.t1 h3{font-size:clamp(28px,3vw,40px)}
+.lst b{font-size:clamp(16px,1.5vw,21px)}
+.lst>div>div{min-width:0}.lst small{white-space:normal}
+@media(max-width:1180px){.tel{display:none}.links{font-size:11px}}
+@media(max-width:1000px){.grid{grid-template-columns:1fr 1fr}.m.big{grid-column:span 2}}
+@media(max-width:600px){.grid,.mosaic{grid-template-columns:1fr}.m.big{grid-column:auto}.t1,.t2,.t5{grid-column:auto;grid-row:auto}h1 .l{display:inline}.hero{min-height:760px}.band b,.tile h3{white-space:normal}}
 </style>
 </head>
 <body>
@@ -130,7 +145,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="hero" style="padding:0"><div class="bg"></div><div class="kanji">寿司</div>
 <div class="w"><div class="kick">Restaurant japonais · Draveil</div>
-<h1>L'art du sushi, <em class="gold">à deux pas</em> de chez vous</h1>
+<h1><span class="l">L'art du sushi,</span><span class="l"><em class="gold">à deux pas</em> de chez vous</span></h1>
 <p class="lead">Sushis, makis, california, sashimis et brochettes : sur place, à emporter ou livrés chez vous, 7 jours sur 7.</p>
 <div class="row"><a class="btn red" href="tel:0169837320">Commander · 01 69 83 73 20</a><a class="btn ghost" href="#menus">Voir les menus</a></div></div>
 <div class="seal"><i>LIVRAISON</i><b class="gold">0 €</b><small>offerte dès<br>15 € d'achat</small></div>
@@ -188,7 +203,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="restaurant" style="padding-top:0"><div class="w">
 <div class="resto rv"><div class="cadre"><img src="https://www.sukiyakishop.fr/photos/restaurant.jpg" alt="La salle du restaurant Sukiyaki Shop"></div>
-<div><div class="kick">Le restaurant</div><h2>Une table qui vous <em class="gold">attend</em></h2><p class="sub">Au cœur de Draveil, rue de Mainville. Réservez votre table ou passez prendre votre commande.</p>
+<div><div class="kick">Le restaurant</div><h2>Une table <em class="gold">qui vous attend</em></h2><p class="sub">Au cœur de Draveil, rue de Mainville. Réservez votre table ou passez prendre votre commande.</p>
 <div class="hrs"><div><span>Midi</span><b>11 h – 14 h 30</b></div><div><span>Soir</span><b>18 h – 22 h 30</b></div><div><span>Dimanche midi</span><b>fermé</b></div><div><span>Téléphone</span><b>01 69 83 73 20</b></div><div><span>Mobile</span><b>07 68 73 24 90</b></div></div>
 <a class="btn red" href="tel:0169837320">Réserver une table</a></div></div>
 <div class="map rv"><iframe loading="lazy" src="https://www.google.com/maps?q=3+rue+de+Mainville,+91210+Draveil&output=embed" title="Plan d'accès Sukiyaki Shop"></iframe></div>
