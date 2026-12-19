@@ -126,4 +126,12 @@ header{top:40px}
 .tz h3{font-family:'Shippori Mincho',serif;font-size:28px;margin:6px 0 4px;color:#fff}.tz p{margin:0;color:#ddd0c0;font-size:15px}
 .tz .go{display:inline-block;margin-top:14px;color:var(--gold2);font-size:12px;letter-spacing:.28em;text-transform:uppercase}
 @media(max-width:900px){.phero{height:440px}.phero h1{font-size:44px}.mgrid,.teasers,.steps,.gifts{grid-template-columns:1fr}.cols{columns:1}.zones{grid-template-columns:1fr 1fr}.grp h2{font-size:34px}}
-@media(max-width:900px){.w{padding:0 22px}.links{display:none}.hero{height:auto;padding:200px 0 80px!important}h1{font-size:46px}.seal{display:none}.kanji{font-size:180px;top:120px;right:10px}.band .w,.carte,.salle .w,.liv{grid-template-columns:1fr}.band .w>div{border:0;padding:8px 0}h2{font-size:38px}.head{flex-direction:column;align-items:flex-start}.liv{margin:60px 16px;padding:40px 26px}.tel{font-size:15px;padding:9px 12px}.logo .wm,.logo .rf{font-size:22px}.more span{padding:6px 12px;border:0}.nav{gap:14px}}
+/* Signature N'Online */
+.nol{position:fixed;left:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;padding:7px 14px 7px 7px;border-radius:999px;background:rgba(14,10,9,.82);border:1px solid rgba(201,162,74,.45);backdrop-filter:blur(6px);color:#e9dcc4;font-size:11.5px;letter-spacing:.06em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.35);max-width:34px;overflow:hidden;white-space:nowrap;transition:max-width .5s ease}
+.nol:hover,.nol:focus{max-width:460px}
+.nol i{flex:none;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#7a1f2b,#5a1420);border:1px solid #c9a24a;color:#e8c977;font:700 11px/20px 'Shippori Mincho',serif;text-align:center;font-style:normal}
+.nol b{color:#e8c977;font-weight:600}
+.nol em{font-style:normal;color:#a99a86}
+.copy{flex-basis:100%;margin-top:14px;padding-top:14px;border-top:1px solid rgba(201,162,74,.15);font-size:11.5px;color:#7d7267;line-height:1.6}
+.copy b{color:#c9a24a;font-weight:500}
+@media(max-width:700px){.nol{left:10px;bottom:10px}}
