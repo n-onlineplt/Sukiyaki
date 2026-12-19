@@ -4,66 +4,201 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Accueil · Maquette N'Online pour Sukiyaki Shop</title>
+<title>Sukiyaki Shop · Restaurant japonais à Draveil · Maquette N'Online</title>
 <meta name="author" content="N'Online — n-online.fr">
 <meta name="copyright" content="© 2026 N'Online. Reproduction interdite sans accord écrit.">
 <meta name="robots" content="noindex,nofollow">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700;900&family=Shippori+Mincho:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+:root{--red:#C2272D;--deep:#7E1218;--lac:#0E0A0A;--lac2:#171111;--gold:#C9A24A;--gold2:#E7CE8D;--ivory:#F5EEE3;--mute:#a99d92}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-weight:300;color:var(--ivory);background:var(--lac);font-size:17px;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.w{max-width:1280px;margin:0 auto;padding:0 40px}
+.gold{background:linear-gradient(100deg,#F5E2AE,#C9A24A 45%,#9C7631 70%,#E7CE8D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kick{font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.kick:before{content:"";display:inline-block;width:56px;height:1px;background:var(--gold);vertical-align:middle;margin-right:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 36px;font-weight:500;font-size:14px;letter-spacing:.22em;text-transform:uppercase;border-radius:40px;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.red{background:var(--red);color:#fff}.ghost{border:1px solid var(--gold);color:var(--gold2)}
+h2{font-family:'Shippori Mincho',serif;font-weight:700;font-size:58px;line-height:1.06;margin:18px 0}
+h2 em,h1 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.sub{color:var(--mute);max-width:36em;margin:0}
+section{padding:120px 0}
+.demo{position:relative;z-index:10;background:#C9A24A;color:#0E0A0A;text-align:center;font-weight:500;font-size:14px;letter-spacing:.06em;padding:10px 16px}
+/* en-tête */
+header{position:absolute;left:0;right:0;z-index:5;border-bottom:1px solid rgba(201,162,74,.3)}
+.nav{display:flex;align-items:center;gap:40px;height:116px}
+.logo{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo .wm{font-weight:900;font-size:30px;letter-spacing:.04em;color:#fff;background:var(--red);padding:6px 14px 4px}
+.logo .rf{font-weight:900;font-size:30px;letter-spacing:.04em;color:var(--red);padding:0 14px;transform:scaleY(-1);-webkit-mask-image:linear-gradient(0deg,rgba(0,0,0,.8) 5%,transparent 80%);mask-image:linear-gradient(0deg,rgba(0,0,0,.8) 5%,transparent 80%);height:20px;overflow:hidden;display:flex;align-items:flex-end}
+.logo small{font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.links{margin-left:auto;display:flex;gap:34px;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#e8dccd}
+.links a:hover{color:var(--gold2)}
+.tel{font-family:'Shippori Mincho',serif;font-size:19px;color:var(--gold2);border:1px solid rgba(201,162,74,.6);padding:11px 22px;border-radius:40px}
+/* hero */
+.hero{position:relative;min-height:940px;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=2000&q=80&auto=format&fit=crop') center/cover;animation:zoom 22s ease-out forwards}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,10,10,.95) 0%,rgba(14,10,10,.7) 40%,rgba(14,10,10,.05) 100%),linear-gradient(0deg,var(--lac),transparent 30%)}
+.hero .w{position:relative;z-index:3;width:100%;padding-top:90px}
+.kanji{position:absolute;right:50px;top:150px;z-index:2;font-family:'Shippori Mincho',serif;font-size:280px;line-height:1;color:rgba(201,162,74,.15)}
+h1{font-family:'Shippori Mincho',serif;font-weight:700;font-size:88px;line-height:1.03;margin:22px 0 26px;max-width:8.4em}
+.lead{font-size:20px;color:#e6dacb;max-width:29em;margin:0 0 40px}
+.row{display:flex;gap:16px;flex-wrap:wrap}
+.seal{position:absolute;right:80px;bottom:120px;z-index:3;width:190px;height:190px;border-radius:50%;border:1px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:rgba(14,10,10,.55);backdrop-filter:blur(6px)}
+.seal i{font-style:normal;color:var(--gold);letter-spacing:3px;font-size:13px}.seal b{font-family:'Shippori Mincho',serif;font-size:54px;line-height:1}.seal small{font-size:12px;color:#ddd0c0;line-height:1.4;margin-top:4px}
+/* bandeau */
+.band .w{display:grid;grid-template-columns:repeat(3,1fr);padding-top:26px;padding-bottom:26px;border-top:1px solid rgba(201,162,74,.3);border-bottom:1px solid rgba(201,162,74,.3)}
+.band .w>div{padding:0 28px;border-left:1px solid rgba(201,162,74,.25)}.band .w>div:first-child{border:0;padding-left:0}
+.band b{display:block;font-family:'Shippori Mincho',serif;font-size:22px;color:#fff}.band small{color:var(--mute);font-size:14px}
+/* incontournables */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:56px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.m{position:relative;border-radius:22px;overflow:hidden;background:var(--lac2);border:1px solid rgba(201,162,74,.22);transition:transform .4s,border-color .4s}
+.m:hover{transform:translateY(-6px);border-color:var(--gold)}
+.m .ph{height:300px;background-size:cover;background-position:center;transition:transform .8s}
+.m:hover .ph{transform:scale(1.07)}
+.m .ph:after{content:"";position:absolute;left:0;right:0;top:160px;height:142px;background:linear-gradient(0deg,var(--lac2),transparent)}
+.m .code{position:absolute;top:18px;left:18px;background:var(--red);color:#fff;font-family:'Shippori Mincho',serif;font-weight:800;font-size:16px;padding:6px 14px;border-radius:30px;border:1px solid var(--gold)}
+.m .t{position:relative;padding:4px 24px 26px}
+.m h3{font-family:'Shippori Mincho',serif;font-size:22px;margin:0 0 6px;color:#fff;line-height:1.25}
+.m p{margin:0;color:var(--mute);font-size:14px;line-height:1.55;min-height:66px}
+.m .p{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid rgba(201,162,74,.2)}
+.m .p b{font-family:'Shippori Mincho',serif;font-size:30px;font-weight:700}
+.m .p span{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+.m.big{grid-column:span 2}.m.big .ph{height:300px}
+/* carte en images */
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:250px;gap:18px}
+.tile{position:relative;border-radius:22px;overflow:hidden;background-size:cover;background-position:center}
+.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,10,10,.92),rgba(14,10,10,0) 60%);transition:opacity .4s}
+.tile:hover:before{opacity:.75}
+.tile div{position:absolute;left:26px;right:26px;bottom:22px}
+.tile h3{font-family:'Shippori Mincho',serif;font-size:28px;margin:0;color:#fff}
+.tile small{color:var(--gold2);letter-spacing:.12em}
+.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t5{grid-row:span 2}.t8{grid-column:span 2}
+.tile.t1 h3{font-size:40px}
+/* bande photo */
+.quote{position:relative;padding:170px 0;text-align:center;background:url('https://images.unsplash.com/photo-1615361200141-f45040f367be?w=2000&q=80&auto=format&fit=crop') center/cover fixed}
+.quote:before{content:"";position:absolute;inset:0;background:rgba(14,10,10,.55)}
+.quote .w{position:relative}
+.quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:54px;line-height:1.2;margin:0 auto 20px;max-width:16em;color:#fff}
+/* plateaux */
+.plat{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:26px;overflow:hidden;border:1px solid rgba(201,162,74,.3);background:var(--lac2)}
+.plat .ph{min-height:560px;background:url('https://images.unsplash.com/photo-1553621042-f6e147245754?w=1400&q=80&auto=format&fit=crop') center/cover}
+.plat .t{padding:64px}
+.lst div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid rgba(201,162,74,.2)}
+.lst b{font-family:'Shippori Mincho',serif;font-size:21px;color:#fff;font-weight:700}.lst small{display:block;color:var(--mute);font-size:13px}
+.lst i{font-style:normal;font-family:'Shippori Mincho',serif;font-size:26px;color:var(--gold2);white-space:nowrap}
+/* livraison */
+.liv{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--deep),var(--red) 60%,#a91f25);padding:76px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;border-radius:30px;border:1px solid var(--gold)}
+.liv .kj{position:absolute;right:-20px;bottom:-90px;font-family:'Shippori Mincho',serif;font-size:360px;line-height:1;color:rgba(0,0,0,.13)}
+.liv>*{position:relative}
+.liv .sub{color:#f3dcd0}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 34px}
+.zones span{border:1px solid rgba(231,206,141,.6);border-radius:30px;padding:6px 16px;font-size:14px}
+.card{border:1px solid rgba(231,206,141,.6);padding:30px;background:rgba(14,10,10,.25);border-radius:22px}
+.card div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid rgba(231,206,141,.25)}.card div:last-child{border:0}
+.card b{font-weight:500;color:#fff;text-align:right}
+.white{background:var(--ivory);color:var(--deep)}
+/* restaurant */
+.resto{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.cadre{border-radius:24px;overflow:hidden;border:1px solid var(--gold);padding:12px;background:var(--lac2)}
+.cadre img{display:block;width:100%;border-radius:16px}
+.hrs{margin:28px 0}.hrs div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(201,162,74,.22);padding:12px 0}
+.hrs b{font-family:'Shippori Mincho',serif;font-size:19px;color:var(--gold2);font-weight:700}
+.map{margin-top:70px;border-radius:24px;overflow:hidden;border:1px solid rgba(201,162,74,.3);height:360px}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.4) invert(.9) hue-rotate(180deg)}
+footer{border-top:1px solid rgba(201,162,74,.3);color:#8f8379;font-size:13px;padding:36px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.copy{flex-basis:100%;margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(201,162,74,.15);font-size:11.5px;color:#7d7267;line-height:1.6}.copy b{color:#c9a24a;font-weight:500}
+.nol{position:fixed;left:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;padding:7px 14px 7px 7px;border-radius:999px;background:rgba(14,10,10,.82);border:1px solid rgba(201,162,74,.45);backdrop-filter:blur(6px);color:#e9dcc4;font-size:11.5px;letter-spacing:.06em;box-shadow:0 6px 22px rgba(0,0,0,.35);max-width:36px;overflow:hidden;white-space:nowrap;transition:max-width .5s ease}
+.nol:hover,.nol:focus{max-width:470px}
+.nol i{flex:none;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#7a1f2b,#5a1420);border:1px solid #c9a24a;color:#e8c977;font:700 11px/20px 'Shippori Mincho',serif;text-align:center;font-style:normal}
+.nol b{color:#e8c977;font-weight:600}.nol em{font-style:normal;color:#a99a86}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.links{display:none}h1{font-size:56px}h2{font-size:40px}.grid{grid-template-columns:1fr 1fr}.mosaic{grid-template-columns:1fr 1fr}.plat,.liv,.resto{grid-template-columns:1fr}.seal,.kanji{display:none}.band .w{grid-template-columns:1fr;gap:14px}.band .w>div{border:0;padding:0}.liv{padding:40px}.plat .t{padding:36px}.w{padding:0 22px}.quote{background-attachment:scroll}.quote p{font-size:36px}}
+</style>
 </head>
 <body>
 <div class="demo">Maquette proposée par <b>N'Online</b> à Sukiyaki Shop · ce n'est pas le site officiel du restaurant</div>
 <header><div class="w nav">
-<a class="logo" href="index.html"><span class="wm">SUKIYAKI SHOP</span><span class="rf">SUKIYAKI SHOP</span><small>Restaurant japonais</small></a>
-<nav class="links"><a href="index.html" class="on">Accueil</a><a href="menus.html">Menus</a><a href="carte.html">À la carte</a><a href="livraison.html">Livraison</a><a href="restaurant.html">Le restaurant</a></nav>
+<a class="logo" href="#"><span class="wm">SUKIYAKI SHOP</span><span class="rf">SUKIYAKI SHOP</span><small>Restaurant japonais</small></a>
+<nav class="links"><a href="#menus">Menus</a><a href="#carte">La carte</a><a href="#livraison">Livraison</a><a href="#restaurant">Le restaurant</a></nav>
 <a class="tel" href="tel:0169837320">01 69 83 73 20</a>
 </div></header>
 
-<section class="hero" style="padding:0">
-<div class="bg img" style="background-image:url('https://images.unsplash.com/photo-1553621042-f6e147245754?w=2000&q=80&auto=format&fit=crop')"></div>
-<div class="kanji">寿</div>
-<div class="w">
-<div class="kick"><span class="line"></span>Draveil · rue de Mainville</div>
-<h1>L'art du sushi, <em class="gold">à votre table.</em></h1>
-<p class="lead">Sushis, sashimis et brochettes grillées à la minute. Du M1 au Menu Royal, savourez Sukiyaki Shop sur place, à emporter ou livré chez vous.</p>
-<div class="row"><a class="btn red" href="tel:0169837320">Commander</a><a class="btn ghost" href="menus.html">Découvrir la carte</a></div>
-</div>
-<div class="seal"><i>★★★★★</i><b class="gold">4,4</b><small>plus de 1 000 avis<br>sur Uber Eats</small></div>
+<section class="hero" style="padding:0"><div class="bg"></div><div class="kanji">寿司</div>
+<div class="w"><div class="kick">Draveil · depuis des années</div>
+<h1>L'art du sushi, <em class="gold">à deux pas</em> de chez vous</h1>
+<p class="lead">Sushis, makis, california, sashimis et brochettes préparés minute. Sur place, à emporter ou livrés chez vous, 7 jours sur 7.</p>
+<div class="row"><a class="btn red" href="tel:0169837320">Commander · 01 69 83 73 20</a><a class="btn ghost" href="#menus">Voir les menus</a></div></div>
+<div class="seal"><i>LIVRAISON</i><b class="gold">0 €</b><small>offerte dès<br>15 € d'achat</small></div>
 </section>
 
 <div class="band"><div class="w">
-<div><b>Livraison offerte</b><small>à domicile dès 15 € d'achat</small></div>
 <div><b>Ouvert 7 jours sur 7</b><small>11 h – 14 h 30 · 18 h – 22 h 30</small></div>
-<div><b>3 rue de Mainville</b><small>91210 Draveil · fermé le dimanche midi</small></div>
+<div><b>Livraison offerte dès 15 €</b><small>Draveil et 6 villes voisines</small></div>
+<div><b>Sur place ou à emporter</b><small>3 rue de Mainville, Draveil</small></div>
 </div></div>
 
+<section id="menus"><div class="w">
+<div class="head rv"><div><div class="kick">Les incontournables</div><h2>Vos menus <em class="gold">préférés</em></h2></div><p class="sub">Une sélection parmi nos 62 menus. Demandez la carte complète au restaurant ou par téléphone.</p></div>
+<div class="grid">
+<article class="m big rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1607301405390-d831c242f59b?w=1200&q=75&auto=format&fit=crop')"></div><span class="code">L6</span><div class="t"><h3>Sashimis &amp; makis</h3><p>6 makis, 2 sushis saumon, 2 thon, 3 sashimis saumon, 3 thon, 3 daurade et riz</p><div class="p"><span>Le généreux</span><b class="gold">22,00 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1562802378-063ec186a863?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L1</span><div class="t"><h3>18 california</h3><p>6 saumon, 6 thon, 6 concombre</p><div class="p"><span>Best-seller</span><b class="gold">14,50 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1583623025817-d180a2221d0a?w=700&q=75&auto=format&fit=crop')"></div><span class="code">M8</span><div class="t"><h3>Sashimis, makis</h3><p>3 sushis saumon, 6 makis saumon, 6 sashimis saumon</p><div class="p"><span>Le midi</span><b class="gold">11,80 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1534482421-64566f976cfa?w=700&q=75&auto=format&fit=crop')"></div><span class="code">S1</span><div class="t"><h3>12 sashimis</h3><p>3 saumon, 3 thon, 3 daurade, 3 maquereau et riz</p><div class="p"><span>Pur poisson</span><b class="gold">14,50 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=700&q=75&auto=format&fit=crop')"></div><span class="code">M9</span><div class="t"><h3>12 iromakis</h3><p>6 iromakis saumon cheese, 6 iromakis avocat cheese</p><div class="p"><span>Coloré</span><b class="gold">10,00 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L8</span><div class="t"><h3>Sushis, makis</h3><p>6 sushis saumon, 6 makis saumon</p><div class="p"><span>Classique</span><b class="gold">14,50 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L5</span><div class="t"><h3>Sashimis, sushis</h3><p>6 sashimis saumon, 3 sashimis thon, sushis saumon et thon</p><div class="p"><span>Raffiné</span><b class="gold">15,50 €</b></div></div></article>
+</div></div></section>
+
+<section id="carte" style="padding-top:0"><div class="w">
+<div class="head rv"><div><div class="kick">À la carte</div><h2>Plus de 220 <em class="gold">créations</em></h2></div><p class="sub">Composez votre plateau pièce par pièce : du maki à 4 € aux sashimis, en passant par nos créations maison.</p></div>
+<div class="mosaic">
+<div class="tile t1 rv" style="background-image:url('https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=1200&q=75&auto=format&fit=crop')"><div><small>dès 4,50 € les 6</small><h3>California</h3></div></div>
+<div class="tile t2 rv" style="background-image:url('https://images.unsplash.com/photo-1563612116625-3012372fccce?w=1000&q=75&auto=format&fit=crop')"><div><small>dès 3,80 € les 2</small><h3>Sushis</h3></div></div>
+<div class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1564489563601-c53cfc451e93?w=600&q=75&auto=format&fit=crop')"><div><small>dès 4,00 € les 6</small><h3>Makis</h3></div></div>
+<div class="tile t5 rv" style="background-image:url('https://images.unsplash.com/photo-1534482421-64566f976cfa?w=600&q=75&auto=format&fit=crop&crop=left')"><div><small>dès 6,80 €</small><h3>Sashimis</h3></div></div>
+<div class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?w=600&q=75&auto=format&fit=crop')"><div><small>dès 5,50 € les 6</small><h3>Crispy &amp; Massago</h3></div></div>
+<div class="tile rv" style="background-image:url('https://images.unsplash.com/photo-1582450871972-ab5ca641643d?w=600&q=75&auto=format&fit=crop')"><div><small>dès 5,50 € les 6</small><h3>Sukiyaki spécial</h3></div></div>
+<div class="tile t8 rv" style="background-image:url('https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=1000&q=75&auto=format&fit=crop')"><div><small>soupes, nouilles, gyoza, bo bun</small><h3>Chauds &amp; accompagnements</h3></div></div>
+</div></div></section>
+
+<div class="quote"><div class="w rv"><p>« Le poisson tranché devant vous, le riz préparé chaque jour. »</p><div class="kick" style="display:inline-block">Sukiyaki Shop · Draveil</div></div></div>
+
 <section><div class="w">
-<div class="head"><div><div class="kick"><span class="line"></span>La carte</div><h2>Vos menus,<br><em class="gold">du M1 au M9</em></h2></div><p class="sub">Les menus que vous aimez, préparés à la commande chaque jour.</p></div>
-<div class="carte">
-<div class="m"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1727281970324-4bda7bab3073?w=700&q=80&auto=format&fit=crop')"></div><span class="code">M1</span><div class="t"><h3>4 brochettes</h3><p>2 poulet, 2 boulettes</p><span class="p gold">7,50 €</span></div></div>
-<div class="m"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=700&q=80&auto=format&fit=crop')"></div><span class="code">M4</span><div class="t"><h3>Brochettes &amp; californias</h3><p>4 brochettes, 6 californie saumon, 6 californie thon</p><span class="p gold">12,80 €</span></div></div>
-<div class="m"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=700&q=80&auto=format&fit=crop')"></div><span class="code">M6</span><div class="t"><h3>9 sashimis</h3><p>Saumon, thon, daurade et 4 brochettes</p><span class="p gold">14,50 €</span></div></div>
-<div class="m"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=700&q=80&auto=format&fit=crop')"></div><span class="code">M8</span><div class="t"><h3>Sashimis &amp; makis</h3><p>3 sushi saumon, 6 maki saumon, 6 sashimi saumon</p><span class="p gold">11,80 €</span></div></div>
-</div>
-<div class="more" style="margin-bottom:10px"><span>Menu Chirashi</span><span>Menu Royal</span><span>Sans brochette</span><span>À la carte · <b>California saumon avocat 4,80 €</b></span></div>
-<div style="text-align:center;margin-top:50px"><a class="btn ghost" href="menus.html">Voir tous les menus</a></div></div></section>
+<div class="plat rv"><div class="ph"></div><div class="t">
+<div class="kick">À partager</div><h2>Les <em class="gold">plateaux</em></h2><p class="sub">Pour un dîner à deux, en famille ou entre amis.</p>
+<div class="lst">
+<div><div><b>Plateau 24 pièces · F1</b><small>18 sashimis, 6 makis, 3 sushis, soupe, salade, riz</small></div><i>22,00 €</i></div>
+<div><div><b>2 personnes · F3</b><small>8 sushis, 12 makis et california, 12 sashimis</small></div><i>35,80 €</i></div>
+<div><div><b>4 personnes · F5</b><small>24 makis et california, 20 sushis, 12 sashimis, 4 temakis</small></div><i>68,00 €</i></div>
+<div><div><b>6 personnes · F6</b><small>36 makis et california, 30 sushis, 18 sashimis, 18 brochettes</small></div><i>108,00 €</i></div>
+</div></div></div>
+</div></section>
 
-<section style="padding:0 0 120px"><div class="w"><div class="teasers"><a class="tz" href="menus.html"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=900&q=80&auto=format&fit=crop')"></div><div class="t"><div class="kick">62 menus</div><h3>Nos menus</h3><p>Du M1 au plateau 6 personnes</p><span class="go">Découvrir →</span></div></a><a class="tz" href="carte.html"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=900&q=80&auto=format&fit=crop')"></div><div class="t"><div class="kick">220 références</div><h3>À la carte</h3><p>Makis, california, sushis, desserts</p><span class="go">Découvrir →</span></div></a><a class="tz" href="livraison.html"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=900&q=80&auto=format&fit=crop')"></div><div class="t"><div class="kick">7 villes</div><h3>Livraison gratuite</h3><p>Dès 15 €, une boisson offerte</p><span class="go">Découvrir →</span></div></a></div></div></section>
-<div class="salle"><section><div class="w">
-<div class="cadre"><img src="https://www.sukiyakishop.fr/photos/restaurant.jpg" alt="La salle du restaurant Sukiyaki Shop"></div>
-<div><div class="kick"><span class="line"></span>Notre maison</div><h2>Une table qui vous <em class="gold">attend</em></h2><p class="sub">L'éventail rouge, la salle chaleureuse, l'accueil de toujours. Réservez votre table ou passez prendre votre menu.</p>
-<div class="tels"><div><span>Restaurant</span><b>01 69 83 73 20</b></div><div><span>Ligne 2</span><b>09 50 61 15 05</b></div><div><span>Mobile</span><b>07 68 73 24 90</b></div></div>
-<a class="btn red" href="tel:0169837320">Réserver une table</a></div>
-</div></section></div>
+<section id="livraison" style="padding-top:0"><div class="w"><div class="liv rv"><div class="kj">配達</div>
+<div><div class="kick" style="color:var(--gold2)">Livraison</div><h2>Chez vous, <em>tout simplement</em></h2><p class="sub">Livraison offerte dès 15 € d'achat dans 7 villes. Une boisson offerte dès 15 €, et dès 30 € une bière Asahi, des lychees ou du nougat.</p>
+<div class="zones"><span>Draveil</span><span>Juvisy</span><span>Vigneux</span><span>Ris-Orangis</span><span>Montgeron</span><span>Viry-Châtillon</span><span>Soisy</span></div>
+<a class="btn white" href="tel:0169837320">Appeler · 01 69 83 73 20</a></div>
+<div class="card"><div><span>Livraison</span><b>offerte dès 15 €</b></div><div><span>Dès 15 €</span><b>une boisson offerte</b></div><div><span>Dès 30 €</span><b>Asahi, lychees ou nougat</b></div><div><span>Midi</span><b>11 h – 14 h 30</b></div><div><span>Soir</span><b>18 h – 22 h 30</b></div></div>
+</div></div></section>
 
-<div class="liv">
-<div class="kj">配</div>
-<div><div class="kick" style="color:#F3DDA6"><span class="line" style="background:#F3DDA6"></span>Livraison</div><h2 style="color:#fff">Livré chez vous,<br><em>offert dès 15 €</em></h2><p style="font-size:19px;margin:0 0 34px;color:#ffe9e2">Un appel suffit. Aussi sur Uber Eats et Deliveroo.</p><a class="btn white" href="tel:0169837320">Appeler le 01 69 83 73 20</a></div>
-<div class="card"><div><span>Tous les jours</span><b>11 h – 14 h 30</b></div><div><span>Le soir</span><b>18 h – 22 h 30</b></div><div><span>Dimanche midi</span><b>fermé</b></div><div><span>Adresse</span><b>3 rue de Mainville</b></div></div>
-</div>
-
+<section id="restaurant" style="padding-top:0"><div class="w">
+<div class="resto rv"><div class="cadre"><img src="https://www.sukiyakishop.fr/photos/restaurant.jpg" alt="La salle du restaurant Sukiyaki Shop"></div>
+<div><div class="kick">Le restaurant</div><h2>Une table qui vous <em class="gold">attend</em></h2><p class="sub">Au cœur de Draveil, rue de Mainville. Réservez votre table ou passez prendre votre commande.</p>
+<div class="hrs"><div><span>Midi</span><b>11 h – 14 h 30</b></div><div><span>Soir</span><b>18 h – 22 h 30</b></div><div><span>Dimanche midi</span><b>fermé</b></div><div><span>Téléphone</span><b>01 69 83 73 20</b></div><div><span>Mobile</span><b>07 68 73 24 90</b></div></div>
+<a class="btn red" href="tel:0169837320">Réserver une table</a></div></div>
+<div class="map rv"><iframe loading="lazy" src="https://www.google.com/maps?q=3+rue+de+Mainville,+91210+Draveil&output=embed" title="Plan d'accès Sukiyaki Shop"></iframe></div>
+</div></section>
 
 <footer><div class="w"><span>Sukiyaki Shop · 3 rue de Mainville, 91210 Draveil · 01 69 83 73 20</span><span>Proposition de nouveau site réalisée par N'Online · photos de plats d'illustration · prix relevés sur sukiyakishop.fr</span><p class="copy">© 2026 <b>N'Online</b> · n-online.fr — Maquette, design et textes sont la création de N'Online, protégés par le droit d'auteur (art. L.111-1 et L.122-4 du Code de la propriété intellectuelle). Toute reproduction ou réutilisation, totale ou partielle, sans accord écrit est interdite. Les marques, logos et photos de Sukiyaki Shop restent la propriété du restaurant.</p></div></footer>
 <a class="nol" href="https://n-online.fr" target="_blank" rel="noopener" title="Création N'Online — maquette protégée"><i>N'</i><span>Création <b>N'Online</b> · © 2026 <em>· maquette protégée, reproduction interdite sans accord</em></span></a>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
