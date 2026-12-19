@@ -76,7 +76,7 @@ h1{font-family:'Shippori Mincho',serif;font-weight:700;font-size:88px;line-heigh
 .tile div{position:absolute;left:26px;right:26px;bottom:22px}
 .tile h3{font-family:'Shippori Mincho',serif;font-size:28px;margin:0;color:#fff}
 .tile small{color:var(--gold2);letter-spacing:.12em}
-.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t5{grid-row:span 2}.t8{grid-column:span 2}
+.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t5{grid-row:span 2}
 .tile.t1 h3{font-size:40px}
 /* bande photo */
 .quote{position:relative;padding:170px 0;text-align:center;background:url('https://images.unsplash.com/photo-1615361200141-f45040f367be?w=2000&q=80&auto=format&fit=crop') center/cover fixed}
@@ -87,7 +87,7 @@ h1{font-family:'Shippori Mincho',serif;font-weight:700;font-size:88px;line-heigh
 .plat{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:26px;overflow:hidden;border:1px solid rgba(201,162,74,.3);background:var(--lac2)}
 .plat .ph{min-height:560px;background:url('https://images.unsplash.com/photo-1553621042-f6e147245754?w=1400&q=80&auto=format&fit=crop') center/cover}
 .plat .t{padding:64px}
-.lst div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid rgba(201,162,74,.2)}
+.lst>div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid rgba(201,162,74,.2)}
 .lst b{font-family:'Shippori Mincho',serif;font-size:21px;color:#fff;font-weight:700}.lst small{display:block;color:var(--mute);font-size:13px}
 .lst i{font-style:normal;font-family:'Shippori Mincho',serif;font-size:26px;color:var(--gold2);white-space:nowrap}
 /* livraison */
@@ -129,9 +129,9 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></header>
 
 <section class="hero" style="padding:0"><div class="bg"></div><div class="kanji">寿司</div>
-<div class="w"><div class="kick">Draveil · depuis des années</div>
+<div class="w"><div class="kick">Restaurant japonais · Draveil</div>
 <h1>L'art du sushi, <em class="gold">à deux pas</em> de chez vous</h1>
-<p class="lead">Sushis, makis, california, sashimis et brochettes préparés minute. Sur place, à emporter ou livrés chez vous, 7 jours sur 7.</p>
+<p class="lead">Sushis, makis, california, sashimis et brochettes : sur place, à emporter ou livrés chez vous, 7 jours sur 7.</p>
 <div class="row"><a class="btn red" href="tel:0169837320">Commander · 01 69 83 73 20</a><a class="btn ghost" href="#menus">Voir les menus</a></div></div>
 <div class="seal"><i>LIVRAISON</i><b class="gold">0 €</b><small>offerte dès<br>15 € d'achat</small></div>
 </section>
@@ -145,13 +145,13 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="menus"><div class="w">
 <div class="head rv"><div><div class="kick">Les incontournables</div><h2>Vos menus <em class="gold">préférés</em></h2></div><p class="sub">Une sélection parmi nos 62 menus. Demandez la carte complète au restaurant ou par téléphone.</p></div>
 <div class="grid">
-<article class="m big rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1607301405390-d831c242f59b?w=1200&q=75&auto=format&fit=crop')"></div><span class="code">L6</span><div class="t"><h3>Sashimis &amp; makis</h3><p>6 makis, 2 sushis saumon, 2 thon, 3 sashimis saumon, 3 thon, 3 daurade et riz</p><div class="p"><span>Le généreux</span><b class="gold">22,00 €</b></div></div></article>
-<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1562802378-063ec186a863?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L1</span><div class="t"><h3>18 california</h3><p>6 saumon, 6 thon, 6 concombre</p><div class="p"><span>Best-seller</span><b class="gold">14,50 €</b></div></div></article>
-<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1583623025817-d180a2221d0a?w=700&q=75&auto=format&fit=crop')"></div><span class="code">M8</span><div class="t"><h3>Sashimis, makis</h3><p>3 sushis saumon, 6 makis saumon, 6 sashimis saumon</p><div class="p"><span>Le midi</span><b class="gold">11,80 €</b></div></div></article>
-<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1534482421-64566f976cfa?w=700&q=75&auto=format&fit=crop')"></div><span class="code">S1</span><div class="t"><h3>12 sashimis</h3><p>3 saumon, 3 thon, 3 daurade, 3 maquereau et riz</p><div class="p"><span>Pur poisson</span><b class="gold">14,50 €</b></div></div></article>
-<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=700&q=75&auto=format&fit=crop')"></div><span class="code">M9</span><div class="t"><h3>12 iromakis</h3><p>6 iromakis saumon cheese, 6 iromakis avocat cheese</p><div class="p"><span>Coloré</span><b class="gold">10,00 €</b></div></div></article>
-<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L8</span><div class="t"><h3>Sushis, makis</h3><p>6 sushis saumon, 6 makis saumon</p><div class="p"><span>Classique</span><b class="gold">14,50 €</b></div></div></article>
-<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L5</span><div class="t"><h3>Sashimis, sushis</h3><p>6 sashimis saumon, 3 sashimis thon, sushis saumon et thon</p><div class="p"><span>Raffiné</span><b class="gold">15,50 €</b></div></div></article>
+<article class="m big rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1607301405390-d831c242f59b?w=1200&q=75&auto=format&fit=crop')"></div><span class="code">L6</span><div class="t"><h3>Sashimis &amp; makis</h3><p>6 makis, 2 sushis saumon, 2 thon, 3 sashimis saumon, 3 thon, 3 daurade et riz</p><div class="p"><span>19 pièces</span><b class="gold">22,00 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1562802378-063ec186a863?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L1</span><div class="t"><h3>18 california</h3><p>6 saumon, 6 thon, 6 concombre</p><div class="p"><span>18 pièces</span><b class="gold">14,50 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1583623025817-d180a2221d0a?w=700&q=75&auto=format&fit=crop')"></div><span class="code">M8</span><div class="t"><h3>Sashimis, makis</h3><p>3 sushis saumon, 6 makis saumon, 6 sashimis saumon</p><div class="p"><span>15 pièces</span><b class="gold">11,80 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1534482421-64566f976cfa?w=700&q=75&auto=format&fit=crop')"></div><span class="code">S1</span><div class="t"><h3>12 sashimis</h3><p>3 saumon, 3 thon, 3 daurade, 3 maquereau et riz</p><div class="p"><span>12 pièces</span><b class="gold">14,50 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=700&q=75&auto=format&fit=crop')"></div><span class="code">M9</span><div class="t"><h3>12 iromakis</h3><p>6 iromakis saumon cheese, 6 iromakis avocat cheese</p><div class="p"><span>12 pièces</span><b class="gold">10,00 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L8</span><div class="t"><h3>Sushis, makis</h3><p>6 sushis saumon, 6 makis saumon</p><div class="p"><span>12 pièces</span><b class="gold">14,50 €</b></div></div></article>
+<article class="m rv"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=700&q=75&auto=format&fit=crop')"></div><span class="code">L5</span><div class="t"><h3>Sashimis, sushis</h3><p>6 sashimis saumon, 3 sashimis thon, sushis saumon et thon</p><div class="p"><span>Sashimis &amp; sushis</span><b class="gold">15,50 €</b></div></div></article>
 </div></div></section>
 
 <section id="carte" style="padding-top:0"><div class="w">
@@ -166,7 +166,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="tile t8 rv" style="background-image:url('https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=1000&q=75&auto=format&fit=crop')"><div><small>soupes, nouilles, gyoza, bo bun</small><h3>Chauds &amp; accompagnements</h3></div></div>
 </div></div></section>
 
-<div class="quote"><div class="w rv"><p>« Le poisson tranché devant vous, le riz préparé chaque jour. »</p><div class="kick" style="display:inline-block">Sukiyaki Shop · Draveil</div></div></div>
+<div class="quote"><div class="w rv"><p>« Une envie de sushis ? Un appel, on s'occupe du reste. »</p><div class="kick" style="display:inline-block">Sukiyaki Shop · Draveil</div></div></div>
 
 <section><div class="w">
 <div class="plat rv"><div class="ph"></div><div class="t">
